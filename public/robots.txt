@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bayubagusbakery.com/sitemap.xml
+Sitemap: https://bayubagus.vercel.app/sitemap.xml

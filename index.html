@@ -3,36 +3,32 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" type="image/webp" href="/assets/logo-utama.webp">
-  <title>PT Bayu Bagus Bakery - Pabrik Roti &amp; Kue Grosir Resmi Baron, Nganjuk Sejak 1995</title>
-  <meta name="description" content="Pabrik roti dan kue grosir di Desa Garu, Baron, Nganjuk, Jawa Timur sejak 1995. Memproduksi puluhan ribu roti sisir, mooncake, dan roti tawar harian bersertifikat Halal &amp; BPOM RI.">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://www.youtube.com https://www.youtube-nocookie.com https://www.google.com;">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <title>PT Bayu Bagus Bakery - Roti Pilihan Keluarga Sejak 1995</title>
+  <meta name="description" content="Profil resmi PT Bayu Bagus Bakery di Dusun Garu, Baron, Nganjuk. Memanggang roti sisir, pia basah, Universal Mooncake, serta roti tawar isi dan polos sejak 1995.">
+  <link rel="canonical" href="https://bayubagus.vercel.app/">
 
-  <link rel="canonical" href="https://bayubagusbakery.com/">
-  <link rel="preload" as="image" href="/assets/logo-utama.webp" type="image/webp" fetchpriority="high">
-
+  <!-- OpenGraph -->
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bayubagus.vercel.app/">
   <meta property="og:site_name" content="PT Bayu Bagus Bakery">
-  <meta property="og:title" content="PT Bayu Bagus Bakery - Pabrik Roti Resmi Baron, Nganjuk Sejak 1995">
-  <meta property="og:description" content="Pabrik roti dan kue grosir di Baron, Nganjuk sejak 1995. Memasok toko kelontong, agen grosir, dan katering di Jawa Timur. Bersertifikat resmi Halal &amp; BPOM RI.">
-  <meta property="og:image" content="/assets/hero_bakery_showcase.webp">
-  <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:title" content="PT Bayu Bagus Bakery - Pabrik Roti Resmi Nganjuk">
-  <meta property="twitter:description" content="Pabrik roti dan kue grosir di Baron, Nganjuk sejak 1995. Bersertifikat resmi Halal &amp; BPOM RI.">
+  <meta property="og:title" content="PT Bayu Bagus Bakery - Roti Pilihan Keluarga Sejak 1995">
+  <meta property="og:description" content="Cerita keluarga, lini roti harian, dan dokumentasi pabrik PT Bayu Bagus Bakery di Baron, Nganjuk sejak 1995.">
+  <meta property="og:image" content="https://bayubagus.vercel.app/assets/factory/pabrik-aerial.webp">
 
-  <!-- Schema.org Industrial Bakery Profile -->
+  <!-- Schema.org -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Bakery",
-    "name": "PT. Bayu Bagus Bakry",
-    "alternateName": "PT Bayu Bagus Bakery",
-    "image": "/assets/hero_bakery_showcase.webp",
-    "description": "Pabrik roti dan kue skala industri bersertifikat Halal & BPOM RI di Baron, Nganjuk, Jawa Timur sejak 1995.",
+    "name": "PT Bayu Bagus Bakery",
+    "url": "https://bayubagus.vercel.app/",
+    "image": "https://bayubagus.vercel.app/assets/factory/pabrik-aerial.webp",
+    "description": "Pabrik roti dan kue keluarga di Dusun Garu, Baron, Nganjuk sejak 1995.",
     "telephone": "+6281234714911",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "RT.02/RW.02, Dusun Garu",
+      "streetAddress": "Dusun Garu, RT 02/RW 02, Desa Garu",
       "addressLocality": "Baron",
       "addressRegion": "Kabupaten Nganjuk, Jawa Timur",
       "postalCode": "64394",
@@ -54,120 +50,209 @@
   }
   </script>
 
-  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <!-- Progressive enhancement flag for motion helpers -->
+  <script>document.documentElement.classList.add('js');</script>
+
+  <!-- Preload LCP hero image -->
+  <link rel="preload" as="image" href="/assets/factory/loyang-mooncake.webp" fetchpriority="high">
+
+  <!-- Typography: Archivo Variable (wdth + wght) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
-  <noscript>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
-  </noscript>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
 
-  <!-- Stylesheets -->
+  <!-- Main Stylesheet -->
   <link rel="stylesheet" href="/src/styles/main.css">
-  <link rel="stylesheet" href="/src/styles/header.css">
-  <link rel="stylesheet" href="/src/styles/hero.css">
-  <link rel="stylesheet" href="/src/styles/video.css">
-  <link rel="stylesheet" href="/src/styles/components.css">
 </head>
 <body>
-  <a href="#hero" class="skip-link">Lewati ke konten utama</a>
+  <a href="#utama" class="skip-link">Lewati ke konten utama</a>
 
-  <!-- Header -->
-  <header class="site-header" id="site-header">
-    <div class="container header-container">
-      <a href="#" class="logo-link">
-        <img src="/assets/logo-utama.webp" alt="Logo Resmi PT Bayu Bagus Bakery" class="logo-img" width="56" height="44" fetchpriority="high" decoding="sync">
-        <div class="logo-text">
-          <span class="logo-title">Bayu Bagus Bakery</span>
-          <span class="logo-sub">Pabrik Roti Baron, Nganjuk</span>
+  <!-- Hero: Menu column + Sticky crossfading factory photography -->
+  <header class="hero-stage" id="beranda">
+    <!-- Left Paper Sheet (Navigation + Hero Claim) -->
+    <div class="hero-sheet">
+      <!-- Top Bar inside Paper Sheet -->
+      <div class="flex items-center justify-between gap-4">
+        <a href="#beranda" class="inline-flex items-center min-h-11 no-underline" aria-label="Beranda PT Bayu Bagus Bakery">
+          <img
+            src="/assets/logo.webp"
+            alt="Logo PT Bayu Bagus Bakery"
+            width="104"
+            height="44"
+            class="site-logo"
+            fetchpriority="high"
+          >
+        </a>
+
+        <!-- Desktop Navigation (4 links) -->
+        <nav class="hidden md:flex items-center gap-7" aria-label="Navigasi Utama">
+          <a href="#cerita" class="nav-link">Cerita</a>
+          <a href="#produk" class="nav-link">Produk</a>
+          <a href="#mutu" class="nav-link">Mutu</a>
+          <a href="#kontak" class="nav-link">Kontak</a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button
+          type="button"
+          id="menu-toggle"
+          class="md:hidden inline-flex items-center justify-center min-h-11 min-w-11 text-[var(--ink)]"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav
+        id="mobile-drawer"
+        class="hidden md:hidden fixed inset-0 z-50 bg-[var(--bg)] p-6 flex-col justify-between"
+        aria-label="Navigasi Seluler"
+      >
+        <div class="flex items-center justify-between">
+          <img src="/assets/logo.webp" alt="Logo PT Bayu Bagus Bakery" width="104" height="44" class="site-logo">
+          <button
+            type="button"
+            id="menu-close"
+            class="inline-flex items-center justify-center min-h-11 min-w-11 text-[var(--ink)]"
+            aria-label="Tutup menu navigasi"
+          >
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 6l12 12M18 6l-12 12"></path>
+            </svg>
+          </button>
         </div>
-      </a>
 
-      <nav class="desktop-nav" aria-label="Navigasi Utama">
-        <a href="#tentang" class="nav-item">Profil</a>
-        <a href="#pabrik" class="nav-item">Fasilitas</a>
-        <a href="#produk" class="nav-item">Produk</a>
-        <a href="#sertifikasi" class="nav-item">Legalitas</a>
-        <a href="#distribusi" class="nav-item">Distribusi</a>
-        <a href="#kontak" class="nav-item">Kontak</a>
+        <div class="flex flex-col gap-4 my-auto">
+          <a href="#cerita" class="mobile-nav-link type-head text-[var(--ink)] no-underline py-2">Cerita</a>
+          <a href="#produk" class="mobile-nav-link type-head text-[var(--ink)] no-underline py-2">Produk</a>
+          <a href="#mutu" class="mobile-nav-link type-head text-[var(--ink)] no-underline py-2">Mutu</a>
+          <a href="#video" class="mobile-nav-link type-head text-[var(--ink)] no-underline py-2">Video Pabrik</a>
+          <a href="#kontak" class="mobile-nav-link type-head text-[var(--ink)] no-underline py-2">Kontak</a>
+        </div>
+
+        <a
+          href="https://wa.me/6281234714911?text=Halo%20PT%20Bayu%20Bagus%20Bakery,%20saya%20ingin%20tanya%20informasi%20produk%20dan%20pabrik."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-primary w-full"
+        >
+          Hubungi WhatsApp
+        </a>
       </nav>
 
-      <div class="header-actions">
-        <a href="https://wa.me/6281234714911?text=Halo%20PT%20Bayu%20Bagus%20Bakery,%20saya%20ingin%20tanya%20syarat%20pasokan%20roti%20grosir." target="_blank" rel="noopener noreferrer" class="btn-whatsapp btn-header">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.694.072-2.115-.515-1.785-.736-2.91-2.56-3.001-.681-.088-.121-.714-.951-.714-1.812 0-.86.449-1.282.608-1.455.159-.174.346-.217.462-.217.116 0 .232.001.332.006.107.005.25.04.391.38.144.348.491 1.2.534 1.288.043.088.072.19.014.305-.058.116-.087.189-.174.29-.087.102-.183.228-.261.306-.087.087-.178.182-.077.355.101.173.45 0.743.966 1.203.665.592 1.226.776 1.4.863.174.087.276.073.377-.044.102-.116.435-.508.551-.682.116-.174.232-.145.391-.087s1.014.478 1.188.565c.174.087.29.13.333.203.043.072.043.42-.101.825zM12 2C6.477 2 2 6.477 2 12c0 1.891.524 3.66 1.434 5.174L2 22l4.981-1.309A9.948 9.948 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg>
-          WhatsApp Pabrik
-        </a>
-        <button class="mobile-menu-toggle" id="menu-toggle-btn" aria-label="Buka Menu Navigasi" aria-expanded="false">
-          <span class="bar bar-1"></span>
-          <span class="bar bar-2"></span>
-          <span class="bar bar-3"></span>
-        </button>
+      <!-- Hero Core Statement -->
+      <div class="my-auto py-8 md:py-14 max-w-[34rem]">
+        <h1 class="type-display text-[var(--ink)] lines mb-5">
+          <span class="line"><span data-line style="--i: 0">Roti keluarga</span></span>
+          <span class="line"><span data-line style="--i: 1" class="text-[var(--accent)]">sejak 1995</span></span>
+        </h1>
+
+        <p class="type-body text-[var(--muted)] max-w-[38ch] mb-7" data-rise style="--i: 2">
+          Dipanggang setiap subuh di Baron, Nganjuk dengan resep keluarga dan isian melimpah untuk meja makan Jawa Timur.
+        </p>
+
+        <div data-rise style="--i: 3">
+          <a href="#produk" class="btn-primary w-full sm:w-auto">
+            Lihat produk
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Quiet bottom anchor -->
+      <div class="flex flex-wrap items-center justify-between gap-2 type-small text-[var(--muted)] pt-3">
+        <span>PT Bayu Bagus Bakery</span>
+        <span>Baron, Nganjuk</span>
       </div>
     </div>
 
-    <!-- Mobile Navigation Drawer -->
-    <nav class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Navigasi Seluler">
-      <div class="mobile-nav-links">
-        <a href="#tentang" class="mobile-nav-item">Profil Pabrik</a>
-        <a href="#pabrik" class="mobile-nav-item">Fasilitas &amp; Video</a>
-        <a href="#produk" class="mobile-nav-item">Roti Unggulan</a>
-        <a href="#sertifikasi" class="mobile-nav-item">Standar Mutu</a>
-        <a href="#distribusi" class="mobile-nav-item">Rute Distribusi</a>
-        <a href="#kontak" class="mobile-nav-item">Kontak Pabrik</a>
-        <a href="https://wa.me/6281234714911?text=Halo%20PT%20Bayu%20Bagus%20Bakery,%20saya%20ingin%20tanya%20syarat%20pasokan%20roti%20grosir." target="_blank" rel="noopener noreferrer" class="btn-whatsapp mobile-btn-cta">
-          Hubungi WhatsApp Pabrik
-        </a>
+    <!-- Right Sticky Photograph Panel with Slow Crossfade (100% Real Factory Stills) -->
+    <div class="hero-media-panel" id="hero-crossfade">
+      <img
+        src="/assets/factory/loyang-mooncake.webp"
+        alt="Loyang Universal Mooncake bercap BBB keluar dari lini pencetakan pabrik PT Bayu Bagus Bakery"
+        width="1920"
+        height="1080"
+        class="hero-slide is-active"
+        fetchpriority="high"
+        decoding="async"
+      >
+      <img
+        src="/assets/factory/lini-konveyor.webp"
+        alt="Deretan kue bulan keemasan bergerak di ban berjalan ruang produksi PT Bayu Bagus Bakery"
+        width="1920"
+        height="1080"
+        class="hero-slide"
+        decoding="async"
+      >
+      <img
+        src="/assets/factory/sortir-higienis.webp"
+        alt="Tim produksi menyortir kue panggang hangat dengan sarung tangan higienis"
+        width="1920"
+        height="1080"
+        class="hero-slide"
+        decoding="async"
+      >
+
+      <!-- Bottom Paper Bar on Photograph -->
+      <div class="absolute inset-x-0 bottom-0 z-10 bg-[var(--bg)] px-5 py-3 flex flex-wrap items-center justify-between gap-2 type-small text-[var(--ink)]">
+        <span class="font-medium">Dusun Garu, Baron, Nganjuk</span>
+        <span class="nums text-[var(--muted)]">Senin&ndash;Minggu &middot; 08.00&ndash;15.00 WIB</span>
       </div>
-    </nav>
+    </div>
   </header>
 
-  <main>
-    <!-- Hero Section -->
-    <section class="hero-section" id="hero">
-      <div class="container">
-        <div class="hero-grid">
-          <div class="hero-text-content">
-            <span class="hero-eyebrow">Roti Pilihan Keluarga Sejak 1995 · Pabrik Resmi Nganjuk</span>
-            <h1 class="hero-title">Roti Segar Setiap Pagi dari <span class="highlight-text">Dapur Industri Kami di Baron, Nganjuk</span></h1>
-            <p class="hero-description">Setiap subuh kami memanggang puluhan ribu loyang roti untuk memasok toko kelontong, agen grosir, warung, dan pesanan hajatan di Jawa Timur. Diproduksi higienis dengan standar pabrik modern, berizin resmi BPOM RI, dan bersertifikat Halal.</p>
-            
-            <div class="hero-cta-group">
-              <a href="https://wa.me/6281234714911?text=Halo%20PT%20Bayu%20Bagus%20Bakery,%20saya%20tertarik%20kemitraan%20pasokan%20roti%20pabrik." target="_blank" rel="noopener noreferrer" class="btn-primary btn-lg">
-                Hubungi Pasokan Pabrik
-              </a>
-              <a href="#pabrik" class="btn-secondary btn-lg">
-                Tonton Video Tur Pabrik
-              </a>
-            </div>
-
-            <!-- Unboxed Trust Ledger -->
-            <div class="hero-trust-ledger">
-              <div class="trust-entry">
-                <span class="trust-title">100+ Perajin</span>
-                <span class="trust-sub">Tenaga Kerja Lokal Nganjuk</span>
-              </div>
-              <div class="trust-entry">
-                <span class="trust-title">Standar CPPOB</span>
-                <span class="trust-sub">Ruang Bersih Uji BPOM</span>
-              </div>
-              <div class="trust-entry">
-                <span class="trust-title">BPOM MD</span>
-                <span class="trust-sub">Izin Edar Sah &amp; Halal</span>
-              </div>
-              <div class="trust-entry">
-                <span class="trust-title">Resep 1995</span>
-                <span class="trust-sub">Isian Padat Tidak Pelit</span>
-              </div>
+  <main id="utama">
+    <!-- Section 1: Story (Narrow editorial column + asymmetric real factory photo pair) -->
+    <section class="chapter bg-[var(--bg)]" id="cerita">
+      <div class="wrap">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          <div class="lg:col-span-5 min-w-0">
+            <h2 class="type-head text-[var(--ink)] mb-6" data-reveal style="--stagger: 0">
+              Tiga dekade dari Dusun Garu
+            </h2>
+            <div class="space-y-5 type-body text-[var(--muted)] max-w-[48ch]">
+              <p data-reveal style="--stagger: 1">
+                Usaha ini dimulai oleh H. Zoenarto pada 1995 dari dapur sederhana di Dusun Garu, Kecamatan Baron, Kabupaten Nganjuk. Sejak hari pertama, adonan diaduk tengah malam agar roti bisa tiba hangat di warung dan rumah warga saat subuh.
+              </p>
+              <p data-reveal style="--stagger: 2">
+                Pelanggan lama mengenal Bayu Bagus dengan satu kalimat singkat: rotinya nggak pelit. Takaran mentega, pasta kacang hijau kupas, dan selai cokelat dijaga tetap melimpah dari dulu sampai sekarang.
+              </p>
+              <p data-reveal style="--stagger: 3">
+                Kini dapur keluarga tersebut tumbuh menjadi pabrik roti modern yang melibatkan lebih dari 100 warga lokal Baron, dengan jangkauan distribusi di Jawa Timur hingga luar pulau.
+              </p>
             </div>
           </div>
 
-          <div class="hero-visual-content">
-            <figure class="hero-archival-figure">
-              <img src="/assets/hero_bakery_showcase.webp" alt="Lini Pemanggangan Roti PT Bayu Bagus Bakery" class="hero-archival-img" width="480" height="408" fetchpriority="high">
-              <figcaption class="hero-archival-caption">
-                <span>Lini Pemanggangan Oven Industri</span>
-                <span class="hero-caption-location">Dusun Garu, Baron, Nganjuk</span>
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-12 gap-5 items-end min-w-0">
+            <figure class="sm:col-span-7 min-w-0 photo-frame" data-reveal style="--stagger: 1">
+              <img
+                src="/assets/factory/lini-konveyor.webp"
+                alt="Kue bulan hangat melintas di jalur pendinginan pabrik PT Bayu Bagus Bakery"
+                width="1920"
+                height="1080"
+                loading="lazy"
+                decoding="async"
+                class="w-full aspect-[4/5] object-cover"
+              >
+            </figure>
+            <figure class="sm:col-span-5 min-w-0 photo-frame" data-reveal style="--stagger: 2">
+              <img
+                src="/assets/factory/sortir-higienis.webp"
+                alt="Operator produksi menyortir kue sebelum masuk mesin pengemasan"
+                width="1920"
+                height="1080"
+                loading="lazy"
+                decoding="async"
+                class="w-full aspect-[4/5] sm:aspect-square object-cover"
+              >
+              <figcaption class="type-small text-[var(--muted)] mt-3 max-w-[34ch]">
+                Proses penyortiran kue sebelum pengemasan di pabrik Dusun Garu, Baron.
               </figcaption>
             </figure>
           </div>
@@ -175,488 +260,253 @@
       </div>
     </section>
 
-    <!-- Factory Video & Facility Section (#pabrik) -->
-    <section class="factory-section" id="pabrik">
-      <div class="container">
-        <div class="section-header text-center">
-          <span class="section-eyebrow">Fasilitas Produksi &amp; Teknologi</span>
-          <h2 class="section-title">Melihat Langsung Proses Pemanggangan di Desa Garu</h2>
-          <p class="section-lead">Di pabrik kami di Baron, puluhan sak tepung terigu pilihan diolah setiap fajar. Kami memadukan keterampilan tangan ratusan warga lokal dengan jajaran oven putar kapasitas besar serta mesin pengaduk otomatis. Prosesnya tertutup dan bersih untuk memastikan setiap loyang yang matang memiliki kelembutan dan aroma panggangan yang sama.</p>
-        </div>
+    <!-- Section 2: Products (Concise 4-line flagship overview, zero bloat) -->
+    <section class="chapter bg-[var(--surface)]" id="produk">
+      <div class="wrap">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          <div class="lg:col-span-4 min-w-0">
+            <h2 class="type-head text-[var(--ink)] mb-4" data-reveal style="--stagger: 0">
+              Empat lini andalan kami
+            </h2>
+            <p class="type-body text-[var(--muted)] max-w-[38ch]" data-reveal style="--stagger: 1">
+              Dipanggang rutin setiap hari untuk menemani sarapan keluarga, bekal sekolah, hingga suguhan tamu di rumah.
+            </p>
+          </div>
 
-        <!-- Dedicated Video Player -->
-        <div class="factory-video-wrapper">
-          <div class="video-frame-container" id="factory-video-container">
-            <div class="video-poster-placeholder" id="factory-video-poster" style="background-image: url('/assets/hero_bakery_showcase.webp');" role="button" tabindex="0">
-              <div class="video-play-btn">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="8 5 19 12 8 19 8 5"/></svg>
-              </div>
-              <div class="video-play-caption">Putar Profil Video Pabrik (2:53 Menit)</div>
-              <div class="video-play-sub">Dokumentasi resmi lini oven putar, pengemasan mesin, dan tim logistik</div>
-            </div>
-          </div>
-        </div>
+          <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-8 min-w-0">
+            <article class="product-entry min-w-0" data-reveal style="--stagger: 1">
+              <h3 class="type-lead text-[var(--ink)] mb-2">Roti Sisir</h3>
+              <p class="type-body text-[var(--muted)] max-w-[40ch]">
+                Resep klasik sejak 1995 dengan serat lembut, olesan mentega wangi, dan taburan gula pasir yang pas untuk teman teh hangat.
+              </p>
+            </article>
 
-        <!-- Unboxed Production Ledger -->
-        <div class="production-ledger-grid">
-          <div class="production-ledger-entry">
-            <h3 class="production-ledger-title">Kebersihan Ruang Panggang</h3>
-            <p class="production-ledger-desc">Ruang pengolahan adonan dirawat higienis setiap hari agar bebas debu, bebas serangga, dan aman untuk bahan baku pangan.</p>
-          </div>
-          <div class="production-ledger-entry">
-            <h3 class="production-ledger-title">Oven Putar Kapasitas Besar</h3>
-            <p class="production-ledger-desc">Sirkulasi panas merata ke seluruh susun loyang, menghasilkan kematangan sempurna dan warna kulit roti keemasan yang seragam.</p>
-          </div>
-          <div class="production-ledger-entry">
-            <h3 class="production-ledger-title">Keterampilan 100+ Pekerja</h3>
-            <p class="production-ledger-desc">Memberdayakan warga sekitar Kecamatan Baron yang telah terampil menjaga konsistensi resep dan kelembutan roti sejak 1995.</p>
-          </div>
-          <div class="production-ledger-entry">
-            <h3 class="production-ledger-title">Pengemasan Rapat Mesin</h3>
-            <p class="production-ledger-desc">Roti langsung dikemas menggunakan mesin begitu dingin agar kelembapan alaminya terkunci rapat sampai ke tangan pembeli.</p>
+            <article class="product-entry min-w-0" data-reveal style="--stagger: 2">
+              <h3 class="type-lead text-[var(--ink)] mb-2">Pia Basah</h3>
+              <p class="type-body text-[var(--muted)] max-w-[40ch]">
+                Berkulit tipis dan empuk dengan isian pasta kacang hijau kupas asli yang padat manis gurih, tidak serik di tenggorokan.
+              </p>
+            </article>
+
+            <article class="product-entry min-w-0" data-reveal style="--stagger: 3">
+              <h3 class="type-lead text-[var(--ink)] mb-2">Universal</h3>
+              <p class="type-body text-[var(--muted)] max-w-[40ch]">
+                Kue bulan harian dengan kulit bermotif khas dan pilihan isian kacang hijau, cokelat pekat, serta pandan wangi.
+              </p>
+            </article>
+
+            <article class="product-entry min-w-0" data-reveal style="--stagger: 4">
+              <h3 class="type-lead text-[var(--ink)] mb-2">Roti Tawar Isi &amp; Polos</h3>
+              <p class="type-body text-[var(--muted)] max-w-[40ch]">
+                Roti tawar kotak dengan kulit pinggiran tipis dan bagian tengah putih empuk, tersedia polos maupun berisi varian rasa di tengahnya.
+              </p>
+            </article>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Company Heritage Section (#tentang) -->
-    <section class="about-section" id="tentang">
-      <div class="container">
-        <div class="about-grid">
-          <figure class="about-figure">
-            <img src="/assets/about_fresh_baking.webp" alt="Proses Pemanggangan Roti Segar Tradisional di Pabrik" width="500" height="400" loading="lazy" decoding="async">
-            <figcaption class="about-figure-caption">Dapur Roti Tradisional Bayu Bagus · Berdiri di Baron sejak 1995</figcaption>
-          </figure>
+    <!-- Section 3: Quality & Food Safety (Full-width cooling tower photo + single dedicated compliance section) -->
+    <section class="chapter bg-[var(--surface-warm)]" id="mutu">
+      <div class="wrap">
+        <div class="mb-12 photo-frame" data-reveal style="--stagger: 0">
+          <video
+            id="ambient-factory-video"
+            src="/assets/factory/lini-produksi.mp4"
+            poster="/assets/factory/cooling-tower.webp"
+            width="1280"
+            height="720"
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            aria-hidden="true"
+            class="w-full aspect-[4/3] sm:aspect-[16/9] lg:aspect-[21/9] object-cover"
+          ></video>
+        </div>
 
-          <div class="about-story">
-            <span class="section-eyebrow">Jejak Kami Sejak 1995</span>
-            <h2 class="section-title">Tiga Dekade Menjaga Kepercayaan Warung dan Keluarga</h2>
-            <p>Perjalanan Bayu Bagus Bakery bermula pada 1995 di tangan H. Zoenarto. Mulanya hanya usaha roti rumahan kecil untuk memenuhi jajanan pasar dan konsumsi warga sekitar Baron. Karena teksturnya yang empuk, tidak serik di tenggorokan, dan isiannya yang padat, pesanan dari pedagang keliling dan warung terus bertambah.</p>
-            
-            <div class="about-quote-box">
-              <div class="about-quote-text">"Kami tetap setia pada prinsip lama: tidak mengakali takaran isian demi keuntungan cepat. Kepercayaan pelanggan warung dan keluarga adalah modal utama kami."</div>
-              <div class="about-quote-author">H. Zoenarto - Pendiri PT Bayu Bagus Bakery</div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          <div class="lg:col-span-4 min-w-0">
+            <h2 class="type-head text-[var(--ink)] mb-4" data-reveal style="--stagger: 0">
+              Bersih, halal, dan teruji
+            </h2>
+            <p class="type-body text-[var(--muted)] max-w-[40ch]" data-reveal style="--stagger: 1">
+              Seluruh proses produksi melewati pengawasan kebersihan ruang panggang dan standar pangan olahan resmi agar tenang dinikmati sekeluarga.
+            </p>
+          </div>
+
+          <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-3 gap-8 min-w-0">
+            <div class="min-w-0" data-reveal style="--stagger: 1">
+              <h3 class="type-lead text-[var(--accent)] mb-2">BPOM RI MD</h3>
+              <p class="type-small text-[var(--ink)] font-semibold nums mb-2">236013017961</p>
+              <p class="type-body text-[var(--muted)]">
+                Terdaftar resmi di badan pengawas pangan nasional untuk lini produk roti olahan.
+              </p>
             </div>
 
-            <p>Kini Desa Garu di Baron berkembang menjadi sentra perajin roti yang dikenal luas di Jawa Timur. Meski kini sudah menjadi pabrik resmi dengan skala produksi puluhan ribu roti per hari, kami tetap memegang teguh resep otentik: isian kacang hijau kupas asli, pasta cokelat pekat, dan selai buah nyata.</p>
+            <div class="min-w-0" data-reveal style="--stagger: 2">
+              <h3 class="type-lead text-[var(--accent)] mb-2">100% Halal</h3>
+              <p class="type-small text-[var(--ink)] font-semibold mb-2">BPJPH &amp; LPPOM MUI</p>
+              <p class="type-body text-[var(--muted)]">
+                Seluruh tepung, ragi, mentega, cokelat, dan isian terverifikasi halal resmi.
+              </p>
+            </div>
+
+            <div class="min-w-0" data-reveal style="--stagger: 3">
+              <h3 class="type-lead text-[var(--accent)] mb-2">Standar CPPOB</h3>
+              <p class="type-small text-[var(--ink)] font-semibold mb-2">100+ Tenaga Kerja Lokal</p>
+              <p class="type-body text-[var(--muted)]">
+                Ruang panggang higienis, oven rotary otomatis, dan pengemasan rapat.
+              </p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Product Showcase Section (#produk) - Classic Editorial Catalog -->
-    <section class="product-showcase-section" id="produk">
-      <div class="container">
-        <div class="section-header text-center">
-          <span class="section-eyebrow">Katalog Produk Utama</span>
-          <h2 class="section-title">Pilihan Roti Segar Langsung dari Oven Pabrik</h2>
-          <p class="section-lead">Semua pesanan dilayani langsung dari fasilitas produksi di Desa Garu dalam kemasan karton master untuk menjaga kesegaran dan bentuk roti tetap prima.</p>
+    <!-- Section 4: Authentic Factory Video (Click-to-load YouTube facade with real rotary oven poster) -->
+    <section class="chapter bg-[var(--bg)]" id="video">
+      <div class="wrap">
+        <div class="max-w-[44rem] mb-8">
+          <h2 class="type-head text-[var(--ink)] mb-4" data-reveal style="--stagger: 0">
+            Intip dapur pabrik kami
+          </h2>
+          <p class="type-body text-[var(--muted)] max-w-[52ch]" data-reveal style="--stagger: 1">
+            Lihat langsung suasana ruang produksi, deretan oven rotary, dan pengemasan roti di pabrik PT Bayu Bagus Bakery, Baron, Nganjuk.
+          </p>
         </div>
 
-        <!-- Heritage Category Filter Tabs -->
-        <div class="catalog-category-tabs" role="tablist" aria-label="Kategori Produk Roti">
-          <button type="button" class="category-tab-btn active" role="tab" aria-selected="true" data-tab="all">Semua Produk</button>
-          <button type="button" class="category-tab-btn" role="tab" aria-selected="false" data-tab="sisir-pia">Roti Sisir &amp; Pia</button>
-          <button type="button" class="category-tab-btn" role="tab" aria-selected="false" data-tab="mooncake">Universal Mooncake</button>
-          <button type="button" class="category-tab-btn" role="tab" aria-selected="false" data-tab="grosir">Pasokan Grosir</button>
+        <div id="video-slot" class="w-full" data-reveal style="--stagger: 2">
+          <button
+            type="button"
+            id="play-company-video"
+            class="video-trigger"
+            aria-label="Putar video Company Profile PT Bayu Bagus Bakery di YouTube"
+          >
+            <img
+              src="/assets/factory/oven-rotary.webp"
+              alt="Operator memasukkan rak loyang ke dalam oven rotary di pabrik PT Bayu Bagus Bakery"
+              width="1920"
+              height="1080"
+              loading="lazy"
+              decoding="async"
+            >
+            <span class="absolute inset-0 media-scrim flex flex-col items-center justify-center p-6 text-center text-[var(--accent-ink)]">
+              <span class="inline-flex items-center justify-center w-16 h-16 bg-[var(--accent)] text-[var(--accent-ink)] mb-4">
+                <svg class="w-7 h-7 translate-x-0.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M8 5v14l11-7z"></path>
+                </svg>
+              </span>
+              <span class="type-lead font-bold">Putar Profil Pabrik 2022</span>
+              <span class="type-small opacity-90 mt-1 nums">Durasi 2:53 &middot; YouTube Resmi</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Visit & Contact (Visit card on aerial photograph of the actual factory in Baron) -->
+    <section class="visit-stage" id="kontak" aria-labelledby="visit-heading">
+      <div class="visit-photo-wrap">
+        <img
+          src="/assets/factory/pabrik-aerial.webp"
+          alt="Tampak udara kompleks pabrik PT Bayu Bagus Bakery di Dusun Garu, Baron, Nganjuk"
+          width="1920"
+          height="1080"
+          loading="lazy"
+          decoding="async"
+          class="w-full h-full object-cover"
+        >
+      </div>
+
+      <div class="visit-card" data-reveal style="--stagger: 0">
+        <h2 id="visit-heading" class="type-head text-[var(--ink)] mb-4">
+          Kunjungi pabrik
+        </h2>
+
+        <address class="not-italic type-body text-[var(--ink)] mb-6">
+          Dusun Garu, RT 02/RW 02, Desa Garu<br>
+          Kec. Baron, Kab. Nganjuk, Jawa Timur 64394
+        </address>
+
+        <dl class="space-y-2.5 type-small mb-6">
+          <div class="flex justify-between gap-4">
+            <dt class="text-[var(--muted)]">Senin sampai Jumat</dt>
+            <dd class="nums font-medium">08.00&ndash;15.00 WIB</dd>
+          </div>
+          <div class="flex justify-between gap-4">
+            <dt class="text-[var(--muted)]">Minggu</dt>
+            <dd class="nums font-medium">08.00&ndash;15.00 WIB</dd>
+          </div>
+          <div class="flex justify-between gap-4">
+            <dt class="text-[var(--muted)]">Sabtu</dt>
+            <dd class="font-medium text-[var(--accent)]">Libur kantor</dd>
+          </div>
+        </dl>
+
+        <div class="space-y-1.5 type-small mb-6">
+          <p class="text-[var(--muted)]">
+            Kantor &amp; Info Produk:
+            <a href="tel:+6281234714911" class="text-[var(--ink)] font-semibold nums hover:text-[var(--accent)]">0812&#8209;3471&#8209;4911</a>
+          </p>
+          <p class="text-[var(--muted)]">
+            Koordinasi Pengiriman:
+            <a href="tel:+6281112136000" class="text-[var(--ink)] font-semibold nums hover:text-[var(--accent)]">0811&#8209;1213&#8209;6000</a>
+          </p>
         </div>
 
-        <!-- Group 1: Roti Sisir & Pia Tradisional -->
-        <div class="category-group" data-category="sisir-pia">
-          <div class="category-group-header">
-            <h3 class="category-group-title">Roti Sisir &amp; Pia Tradisional</h3>
-            <span class="category-group-tag">Resep Klasik 1995</span>
-          </div>
-
-          <div class="product-grid">
-            <!-- Product 1: Roti Sisir -->
-            <article class="product-entry">
-              <div class="product-entry-photo">
-                <img src="/assets/roti-sisir.webp" alt="Roti Sisir Manis Mentega Klasik Bayu Bagus" class="product-entry-img" width="360" height="270" loading="lazy" decoding="async">
-              </div>
-              <div class="product-entry-header">
-                <h4 class="product-entry-title">Roti Sisir Manis Mentega Klasik</h4>
-                <div class="product-entry-credentials">
-                  <span class="inline-seal">Resep 1995</span>
-                  <span class="inline-seal">Halal Resmi</span>
-                </div>
-              </div>
-              <div class="product-entry-specs">
-                Bobot: <strong>55g &amp; 75g</strong> · Kemasan: <strong>Dus 60-90 Pcs</strong> · Tahan: <strong>7-10 Hari</strong>
-              </div>
-              <p class="product-entry-desc">Roti sisir berserat lembut khas resep lama dengan olesan mentega wangi dan taburan gula pasir legit. Disukai untuk teman minum kopi atau teh hangat keluarga.</p>
-            </article>
-
-            <!-- Product 2: Pia Basah -->
-            <article class="product-entry">
-              <div class="product-entry-photo">
-                <img src="/assets/roti_pia_basah.webp" alt="Roti Pia Basah Kacang Hijau Asli" class="product-entry-img" width="360" height="270" loading="lazy" decoding="async">
-              </div>
-              <div class="product-entry-header">
-                <h4 class="product-entry-title">Roti Pia Basah Kacang Hijau</h4>
-                <div class="product-entry-credentials">
-                  <span class="inline-seal">Pia MM Universal</span>
-                  <span class="inline-seal">Halal Resmi</span>
-                </div>
-              </div>
-              <div class="product-entry-specs">
-                Bobot: <strong>50g</strong> · Kemasan: <strong>Karton Press</strong> · Tahan: <strong>14 Hari</strong>
-              </div>
-              <p class="product-entry-desc">Kulit pia basah tipis lembut dengan isian pasta kacang hijau kupas asli yang padat gurih manis, tidak bikin serik di tenggorokan.</p>
-            </article>
-          </div>
-        </div>
-
-        <!-- Group 2: Universal Mooncake Harian -->
-        <div class="category-group" data-category="mooncake">
-          <div class="category-group-header">
-            <h3 class="category-group-title">Universal Mooncake (Kue Bulan Harian)</h3>
-            <span class="category-group-tag">BPOM RI MD Resmi</span>
-          </div>
-
-          <div class="product-grid">
-            <!-- Product 3: Mooncake Cokelat -->
-            <article class="product-entry">
-              <div class="product-entry-photo">
-                <img src="/assets/mooncake-cokelat.webp" alt="Universal Mooncake Rasa Cokelat Pekat" class="product-entry-img" width="360" height="270" loading="lazy" decoding="async">
-              </div>
-              <div class="product-entry-header">
-                <h4 class="product-entry-title">Universal Mooncake Cokelat Pekat</h4>
-                <div class="product-entry-credentials">
-                  <span class="inline-seal">Universal Line</span>
-                  <span class="inline-seal">Halal Resmi</span>
-                </div>
-              </div>
-              <div class="product-entry-specs">
-                Bobot: <strong>60g</strong> · Dus Master: <strong>90 Pcs</strong> · Tahan: <strong>30 Hari</strong>
-              </div>
-              <p class="product-entry-desc">Kulit kue bulan bermotif khas dengan isian pasta cokelat panggang tebal yang lumer di mulut tanpa rasa manis berlebihan. Tahan lama untuk rute luar kota.</p>
-            </article>
-
-            <!-- Product 4: Mooncake Pandan -->
-            <article class="product-entry">
-              <div class="product-entry-photo">
-                <img src="/assets/mooncake-pandan.webp" alt="Universal Mooncake Rasa Pandan Wangi" class="product-entry-img" width="360" height="270" loading="lazy" decoding="async">
-              </div>
-              <div class="product-entry-header">
-                <h4 class="product-entry-title">Universal Mooncake Pandan Wangi</h4>
-                <div class="product-entry-credentials">
-                  <span class="inline-seal">Aroma Alami</span>
-                  <span class="inline-seal">Halal Resmi</span>
-                </div>
-              </div>
-              <div class="product-entry-specs">
-                Bobot: <strong>60g</strong> · Dus Master: <strong>90 Pcs</strong> · Tahan: <strong>30 Hari</strong>
-              </div>
-              <p class="product-entry-desc">Aroma pandan wangi alami berpadu lembut dengan kulit keemasan. Menjadi pilihan favorit untuk suguhan hajatan, arisan keluarga, dan oleh-oleh daerah.</p>
-            </article>
-
-            <!-- Product 5: Mooncake Kacang Hijau Asli -->
-            <article class="product-entry">
-              <div class="product-entry-photo">
-                <img src="/assets/mooncake-cokelat.webp" alt="Universal Mooncake Kacang Hijau Asli BPOM MD" class="product-entry-img" width="360" height="270" loading="lazy" decoding="async">
-              </div>
-              <div class="product-entry-header">
-                <h4 class="product-entry-title">Universal Mooncake Kacang Hijau Asli</h4>
-                <div class="product-entry-credentials">
-                  <span class="inline-seal">BPOM RI MD 236013017961</span>
-                  <span class="inline-seal">Halal</span>
-                </div>
-              </div>
-              <div class="product-entry-specs">
-                Bobot: <strong>60g</strong> · Izin Edar: <strong>BPOM MD</strong> · Tahan: <strong>30 Hari</strong>
-              </div>
-              <p class="product-entry-desc">Resep legendaris dengan isian pasta kacang hijau kupas asli yang pulen dan padat. Terdaftar resmi di BPOM MD untuk jaminan mutu toko ritel dan swalayan.</p>
-            </article>
-          </div>
-        </div>
-
-        <!-- Authoritative Global Wholesale Action Bar -->
-        <div class="catalog-action-bar">
-          <div class="action-bar-text">
-            <h4>Informasi Pemesanan Dus Karton &amp; Penawaran Grosir</h4>
-            <p>Seluruh pasokan dikirim langsung dari pabrik Baron dalam kemasan karton master untuk menjaga kesegaran maksimal.</p>
-          </div>
-          <a href="https://wa.me/6281234714911?text=Halo%20PT%20Bayu%20Bagus%20Bakery,%20saya%20ingin%20tanya%20harga%20dus%20karton%20dan%20syarat%20pasokan%20grosir." target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
-            Hubungi Layanan Pasokan Grosir (WhatsApp)
+        <div class="flex flex-col gap-3">
+          <a
+            href="https://wa.me/6281234714911?text=Halo%20PT%20Bayu%20Bagus%20Bakery,%20saya%20ingin%20tanya%20informasi%20produk%20dan%20lokasi%20pabrik."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-primary w-full"
+          >
+            Chat WhatsApp
           </a>
-        </div>
-
-        <!-- Classic Wholesale Summary Table -->
-        <div class="wholesale-table-section" data-category="grosir">
-          <div class="wholesale-table-header">
-            <h3 class="wholesale-table-title">Daftar Varian Pasokan Pabrik Lainnya</h3>
-            <p class="wholesale-table-sub">Diproduksi setiap hari untuk kebutuhan pedagang kuliner, kantin, dan etalase warung mitra.</p>
-            <span class="table-scroll-hint">Geser tabel ke samping &rarr;</span>
-          </div>
-          <div class="table-responsive">
-            <table class="wholesale-table">
-              <thead>
-                <tr>
-                  <th>Nama Varian Roti</th>
-                  <th>Bobot Bersih</th>
-                  <th>Standar Kemasan Pabrik</th>
-                  <th>Ketahanan Suhu Ruang</th>
-                  <th>Target Mitra Usaha</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td><strong>Roti Manis Satuan (Cokelat, Stroberi, Durian)</strong></td>
-                  <td>50 gram</td>
-                  <td>Dus karton isi 60 pcs</td>
-                  <td>7 Hari</td>
-                  <td>Toko kelontong, warung sekolah, agen jajanan</td>
-                </tr>
-                <tr>
-                  <td><strong>Roti Sandwich Berlapis (Blueberry, Stroberi, Cokelat)</strong></td>
-                  <td>50 gram</td>
-                  <td>Dus karton isi 60 pcs</td>
-                  <td>7 Hari</td>
-                  <td>Kantin perkantoran, warung stasiun, agen ritel</td>
-                </tr>
-                <tr>
-                  <td><strong>Roti Tawar Kupas &amp; Roti Tawar Kulit (Family Pack)</strong></td>
-                  <td>Pack Keluarga</td>
-                  <td>Karton isi 10 pack</td>
-                  <td>5 Hari</td>
-                  <td>Kedai roti bakar, sarapan hotel, rumah tangga</td>
-                </tr>
-                <tr>
-                  <td><strong>Roti Burger Wijen Bulat (Isi 6 per Bungkus)</strong></td>
-                  <td>Isi 6 Buns/Pack</td>
-                  <td>Karton master boks</td>
-                  <td>6 Hari</td>
-                  <td>Pedagang burger keliling, kafe, kantin cepat saji</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
+          <button type="button" id="toggle-map-btn" class="btn-secondary w-full" aria-expanded="false" aria-controls="map-panel">
+            Buka peta lokasi
+          </button>
         </div>
       </div>
     </section>
 
-    <!-- Compliance & Quality Section (#sertifikasi) - Horizontal Seal Ledger -->
-    <section class="compliance-section" id="sertifikasi">
-      <div class="container">
-        <div class="section-header text-center">
-          <span class="section-eyebrow">Standar dan Legalitas Resmi</span>
-          <h2 class="section-title">Keamanan Pangan Terjamin untuk Ketenangan Mitra dan Konsumen</h2>
-          <p class="section-lead">Sebagai pabrik berbadan hukum resmi, setiap tahapan produksi diawasi ketat dan memenuhi izin peredaran pangan nasional.</p>
-        </div>
-
-        <div class="compliance-ledger">
-          <div class="compliance-entry">
-            <span class="compliance-mark">Izin Penerapan</span>
-            <h3 class="compliance-title">CPPOB BPOM RI</h3>
-            <p class="compliance-desc">Fasilitas produksi terdaftar resmi dalam izin penerapan Cara Produksi Pangan Olahan yang Baik (CPPOB) untuk kelompok Produk Bakeri.</p>
-          </div>
-
-          <div class="compliance-entry">
-            <span class="compliance-mark">Izin Edar Sah</span>
-            <h3 class="compliance-title">BPOM RI MD</h3>
-            <p class="compliance-desc">Produk utama seperti Mooncake Kacang Hijau tercatat dengan nomor resmi BPOM RI MD 236013017961, aman untuk jaringan toko dan swalayan.</p>
-          </div>
-
-          <div class="compliance-entry">
-            <span class="compliance-mark">Sertifikat Halal</span>
-            <h3 class="compliance-title">BPJPH &amp; MUI</h3>
-            <p class="compliance-desc">Seluruh bahan baku tepung, ragi, margarin, dan pasta isian 100% terverifikasi Halal resmi oleh BPJPH dan LPPOM MUI.</p>
-          </div>
-
-          <div class="compliance-entry">
-            <span class="compliance-mark">Kejujuran Mutu</span>
-            <h3 class="compliance-title">Takaran Padat</h3>
-            <p class="compliance-desc">Rasio isian dijaga tebal dan adonan padat. Terkenal di kalangan warung dengan ciri khas "Rotinya Nggak Pelit", menjamin pembeli kembali lagi.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Distribution & Partnerships Section (#distribusi) - 2-Column Dispatch Ledger -->
-    <section class="distribution-section" id="distribusi">
-      <div class="container">
-        <div class="section-header text-center">
-          <span class="section-eyebrow">Rute Pengiriman Armada Pabrik</span>
-          <h2 class="section-title">Menjangkau Agen, Toko, dan Mitra Lintas Kota Setiap Hari</h2>
-          <p class="section-lead">Berlokasi strategis di dekat simpul transportasi Kertosono, armada boks pabrik melayani rute rutin harian di berbagai koridor Jawa Timur.</p>
-        </div>
-
-        <div class="dispatch-grid">
-          <!-- Col 1: Corridors -->
-          <div>
-            <h3 class="dispatch-col-title">Rute Pengiriman Wilayah</h3>
-            <div class="dispatch-list">
-              <div class="dispatch-item">
-                <div class="dispatch-item-title">Jalur Mataraman</div>
-                <div class="dispatch-item-desc">Nganjuk, Baron, Kertosono, Kediri, Tulungagung, Madiun, dan Ngawi.</div>
-              </div>
-              <div class="dispatch-item">
-                <div class="dispatch-item-title">Jalur Tengah</div>
-                <div class="dispatch-item-desc">Jombang, Mojokerto, Sidoarjo, dan wilayah Metropolitan Surabaya.</div>
-              </div>
-              <div class="dispatch-item">
-                <div class="dispatch-item-title">Jalur Timur</div>
-                <div class="dispatch-item-desc">Pasuruan, Probolinggo (cabang perwakilan resmi), Jember, hingga Banyuwangi.</div>
-              </div>
-              <div class="dispatch-item">
-                <div class="dispatch-item-title">Pengiriman Antar-Pulau</div>
-                <div class="dispatch-item-desc">Ekspedisi karton besar untuk produk tahan lama (Mooncake &amp; Pia) ke Bali, Yogyakarta, Jawa Tengah, dan luar Jawa.</div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Col 2: Partnerships -->
-          <div>
-            <h3 class="dispatch-col-title">Ketentuan Kemitraan Pasokan</h3>
-            <div class="dispatch-list">
-              <div class="dispatch-item">
-                <div class="dispatch-item-title">Agen Grosir Wilayah</div>
-                <div class="dispatch-item-desc">Mendapatkan harga langsung dari pabrik untuk disalurkan ke jaringan warung setempat dengan pasokan terjadwal.</div>
-              </div>
-              <div class="dispatch-item">
-                <div class="dispatch-item-title">Toko &amp; Warung Kelontong</div>
-                <div class="dispatch-item-desc">Pasokan rutin roti segar dengan perputaran cepat dan selisih keuntungan penjualan yang sehat (25% - 35%).</div>
-              </div>
-              <div class="dispatch-item">
-                <div class="dispatch-item-title">Pemilik Jasa Katering</div>
-                <div class="dispatch-item-desc">Solusi praktis roti kotak snack box untuk tasyakuran, hajatan keluarga, pengajian, dan rapat instansi kedinasan.</div>
-              </div>
-              <div class="dispatch-item">
-                <div class="dispatch-item-title">Pedagang Burger &amp; Roti Bakar</div>
-                <div class="dispatch-item-desc">Bahan baku roti burger wijen dan roti tawar yang konsisten ukurannya, tidak mudah kempes, dan selalu segar.</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact & WhatsApp Hub (#kontak) -->
-    <section class="contact-section" id="kontak">
-      <div class="container">
-        <div class="contact-grid">
-          <div class="contact-info-panel">
-            <span class="section-eyebrow">Layanan Konsultasi</span>
-            <h2 class="section-title">Mari Bicarakan Kebutuhan Pasokan Roti Anda</h2>
-            <p class="section-lead" style="margin-bottom: 24px;">Bagi pemilik toko kelontong, agen grosir, atau pengelola katering yang ingin menanyakan harga dus karton, jadwal rute pengiriman ke kota Anda, atau meminta sampel tester produk, silakan hubungi admin kami.</p>
-
-            <div class="contact-details-list">
-              <div class="contact-item">
-                <div class="contact-label">Alamat Pabrik &amp; Kantor</div>
-                <div class="contact-value">Dusun Garu, RT.02/RW.02, Desa Garu, Kec. Baron, Kabupaten Nganjuk, Jawa Timur 64394</div>
-              </div>
-
-              <div class="contact-item">
-                <div class="contact-label">Nomor WhatsApp Resmi</div>
-                <div class="contact-value"><a href="https://wa.me/6281234714911" target="_blank" rel="noopener noreferrer">0812-3471-4911</a> (Respons Langsung Hari Kerja)</div>
-              </div>
-
-              <div class="contact-item">
-                <div class="contact-label">Jam Kerja Layanan</div>
-                <table class="schedule-table">
-                  <tr><td>Senin - Jumat</td><td>08.00 - 15.00 WIB</td></tr>
-                  <tr><td>Minggu</td><td>08.00 - 15.00 WIB</td></tr>
-                  <tr style="color: var(--color-red);"><td>Sabtu</td><td>Libur (Perawatan Oven &amp; Pengiriman Khusus)</td></tr>
-                </table>
-              </div>
-            </div>
-
-            <!-- Typographic Quick Inquiry Links -->
-            <div class="inquiry-ledger-box">
-              <h3 class="inquiry-ledger-title">Format Pesan WhatsApp Cepat</h3>
-              <div class="inquiry-links-list">
-                <a href="https://wa.me/6281234714911?text=Halo%20PT%20Bayu%20Bagus%20Bakery,%20saya%20ingin%20tanya%20syarat%20pasokan%20roti%20untuk%20toko%20saya.%20Boleh%20minta%20info%20katalog%20harga%20pabrik?" target="_blank" rel="noopener noreferrer" class="inquiry-ledger-link">
-                  <span class="inquiry-link-title">Tanya Syarat Pasokan Toko Baru</span>
-                  <span class="inquiry-link-arrow">&rarr;</span>
-                </a>
-
-                <a href="https://wa.me/6281234714911?text=Halo%20PT%20Bayu%20Bagus%20Bakery,%20saya%20memerlukan%20pasokan%20roti%20untuk%20acara%20katering/hajatan.%20Mohon%20rekomendasi%20paketnya." target="_blank" rel="noopener noreferrer" class="inquiry-ledger-link">
-                  <span class="inquiry-link-title">Pesanan Acara / Katering Hajatan</span>
-                  <span class="inquiry-link-arrow">&rarr;</span>
-                </a>
-
-                <a href="https://wa.me/6281234714911?text=Halo%20PT%20Bayu%20Bagus%20Bakery,%20toko%20kami%20ingin%20mencoba%20tester%20sampel%20roti%20Bayu%20Bagus.%20Bagaimana%20caranya?" target="_blank" rel="noopener noreferrer" class="inquiry-ledger-link">
-                  <span class="inquiry-link-title">Permintaan Tester Sampel Produk</span>
-                  <span class="inquiry-link-arrow">&rarr;</span>
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Interactive Google Maps Panel -->
-          <div class="contact-map-panel">
-            <div class="map-container-wrapper" id="map-container">
-              <div class="map-placeholder" id="map-placeholder" role="button" tabindex="0">
-                <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                <div class="map-placeholder-title">Klik atau Arahkan Kursor untuk Memuat Peta Pabrik</div>
-                <div class="map-placeholder-sub">Dusun Garu, Desa Garu, Kec. Baron, Kabupaten Nganjuk</div>
-              </div>
-            </div>
-          </div>
-        </div>
+    <!-- Collapsible Interactive Google Map Panel -->
+    <section id="map-panel" class="hidden bg-[var(--surface)]" aria-label="Peta lokasi PT Bayu Bagus Bakery">
+      <div class="wrap py-8">
+        <div id="map-frame-slot" class="w-full h-[380px] sm:h-[440px] bg-[var(--surface-warm)]"></div>
       </div>
     </section>
   </main>
 
-  <!-- Site Footer -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <h2>PT. Bayu Bagus Bakry</h2>
-          <p>Pabrik roti dan kue terpercaya di Baron, Nganjuk sejak 1995. Memanggang setiap subuh untuk menyuplai warung, toko grosir, dan mitra kuliner di seluruh pelosok Jawa Timur.</p>
+  <!-- Closing Scene Footer -->
+  <footer class="bg-[var(--closing-bg)] text-[var(--closing-ink)] py-16 md:py-20">
+    <div class="wrap">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-8 pb-12">
+        <div>
+          <p class="type-display text-[var(--closing-ink)] leading-none">
+            PT Bayu Bagus Bakery
+          </p>
+          <p class="type-body text-[var(--closing-muted)] mt-4 max-w-[46ch]">
+            Roti pilihan keluarga dari Baron, Nganjuk sejak 1995. Tersedia di warung sekitar, agen daerah, dan toko daring resmi.
+          </p>
         </div>
 
-        <div class="footer-links-col">
-          <h3>Navigasi Halaman</h3>
-          <ul class="footer-links-list">
-            <li><a href="#tentang">Profil Pabrik</a></li>
-            <li><a href="#pabrik">Fasilitas &amp; Video</a></li>
-            <li><a href="#produk">Roti Unggulan</a></li>
-            <li><a href="#sertifikasi">Standar Mutu &amp; BPOM</a></li>
-            <li><a href="#distribusi">Rute Pengiriman</a></li>
-            <li><a href="#kontak">Kontak Kami</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-links-col">
-          <h3>Hubungi Pabrik</h3>
-          <ul class="footer-links-list">
-            <li>Dusun Garu RT 02 RW 02, Desa Garu</li>
-            <li>Kecamatan Baron, Kabupaten Nganjuk</li>
-            <li>Jawa Timur 64394, Indonesia</li>
-            <li><a href="https://wa.me/6281234714911" target="_blank" rel="noopener noreferrer" style="color: #25D366; font-weight: 700;">WhatsApp: 0812-3471-4911</a></li>
-          </ul>
-        </div>
+        <nav class="flex flex-wrap gap-6 type-small" aria-label="Navigasi Footer">
+          <a href="#beranda" class="text-[var(--closing-ink)] hover:underline min-h-11 inline-flex items-center">Beranda</a>
+          <a href="#cerita" class="text-[var(--closing-ink)] hover:underline min-h-11 inline-flex items-center">Cerita</a>
+          <a href="#produk" class="text-[var(--closing-ink)] hover:underline min-h-11 inline-flex items-center">Produk</a>
+          <a href="#mutu" class="text-[var(--closing-ink)] hover:underline min-h-11 inline-flex items-center">Mutu</a>
+          <a href="#kontak" class="text-[var(--closing-ink)] hover:underline min-h-11 inline-flex items-center">Kontak</a>
+        </nav>
       </div>
 
-      <div class="footer-bottom">
-        <div>&copy; 2026 PT. Bayu Bagus Bakry. Seluruh Hak Dilindungi Undang-Undang.</div>
-        <div>Pelopor Roti Pilihan Keluarga Sejak 1995 · Bersertifikat BPOM RI &amp; Halal</div>
-      </div>
+      <p class="type-small text-[var(--closing-muted)] max-w-[64ch]">
+        &copy; 2026 PT Bayu Bagus Bakery &middot; Dusun Garu, Baron, Nganjuk, Jawa Timur.
+      </p>
     </div>
   </footer>
 
-  <!-- Floating WhatsApp Pill Button (Desktop only) -->
-  <a href="https://wa.me/6281234714911?text=Halo%20PT%20Bayu%20Bagus%20Bakery,%20saya%20ingin%20tanya%20informasi%20pasokan%20roti%20grosir." target="_blank" rel="noopener noreferrer" class="floating-whatsapp" aria-label="Chat WhatsApp Pabrik">
-    <svg class="floating-whatsapp-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.694.072-2.115-.515-1.785-.736-2.91-2.56-3.001-.681-.088-.121-.714-.951-.714-1.812 0-.86.449-1.282.608-1.455.159-.174.346-.217.462-.217.116 0 .232.001.332.006.107.005.25.04.391.38.144.348.491 1.2.534 1.288.043.088.072.19.014.305-.058.116-.087.189-.174.29-.087.102-.183.228-.261.306-.087.087-.178.182-.077.355.101.173.45 0.743.966 1.203.665.592 1.226.776 1.4.863.174.087.276.073.377-.044.102-.116.435-.508.551-.682.116-.174.232-.145.391-.087s1.014.478 1.188.565c.174.087.29.13.333.203.043.072.043.42-.101.825zM12 2C6.477 2 2 6.477 2 12c0 1.891.524 3.66 1.434 5.174L2 22l4.981-1.309A9.948 9.948 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg>
-    <span>Chat WhatsApp Pabrik</span>
-  </a>
-
-  <!-- Docked Sticky Mobile Bottom Bar (< 768px Thumb Zone) -->
-  <nav class="sticky-bottom-bar" aria-label="Navigasi Aksi Cepat Mobile">
-    <div class="bottom-bar-nav">
-      <a href="#produk" class="bottom-bar-pill">Katalog</a>
-      <a href="#kontak" class="bottom-bar-pill">Lokasi</a>
-    </div>
-    <a href="https://wa.me/6281234714911?text=Halo%20PT%20Bayu%20Bagus%20Bakery,%20saya%20ingin%20tanya%20informasi%20pasokan%20roti%20grosir." target="_blank" rel="noopener noreferrer" class="bottom-bar-whatsapp">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.694.072-2.115-.515-1.785-.736-2.91-2.56-3.001-.681-.088-.121-.714-.951-.714-1.812 0-.86.449-1.282.608-1.455.159-.174.346-.217.462-.217.116 0 .232.001.332.006.107.005.25.04.391.38.144.348.491 1.2.534 1.288.043.088.072.19.014.305-.058.116-.087.189-.174.29-.087.102-.183.228-.261.306-.087.087-.178.182-.077.355.101.173.45 0.743.966 1.203.665.592 1.226.776 1.4.863.174.087.276.073.377-.044.102-.116.435-.508.551-.682.116-.174.232-.145.391-.087s1.014.478 1.188.565c.174.087.29.13.333.203.043.072.043.42-.101.825zM12 2C6.477 2 2 6.477 2 12c0 1.891.524 3.66 1.434 5.174L2 22l4.981-1.309A9.948 9.948 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg>
-      <span>WhatsApp Pabrik</span>
-    </a>
-  </nav>
-
-  <!-- Main JavaScript Bundle -->
-  <script type="module" src="/src/scripts/app.js"></script>
+  <script type="module" src="/src/main.ts"></script>
 </body>
 </html>

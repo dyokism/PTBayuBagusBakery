@@ -1,39 +1,67 @@
-<div align="center">
-  <img src="public/assets/logo-utama.webp" width="96" alt="Logo PT Bayu Bagus Bakery">
+# PT Bayu Bagus Bakery
 
-  # Bayu Bagus Bakery
-  *Profil pabrik roti dan pusat kontak grosir resmi sejak 1995.*
+Website profil perusahaan resmi untuk **PT Bayu Bagus Bakery**, produsen roti keluarga asal Baron, Nganjuk sejak 1995. Dirancang ringan, responsif lintas perangkat (desktop, tablet, dan ponsel), serta memakai dokumentasi asli fasilitas produksi.
 
-  [Fitur](#fitur) • [Pemasangan](#pemasangan) • [Penggunaan](#penggunaan)
-</div>
+## Teknologi
 
-Situs profil resmi dan pusat pemesanan grosir PT Bayu Bagus Bakery, pabrik roti yang beroperasi di Desa Garu, Baron, Nganjuk sejak 1995. Dibangun memakai Vanilla JavaScript dan Vite dengan gaya buku besar klasik tanpa kartu SaaS, dilengkapi video fasilitas produksi, izin edar BPOM serta Halal resmi, dan jalur komunikasi WhatsApp langsung.
+- **Runtime & Package Manager**: Bun
+- **Build Tool**: Vite 5
+- **Bahasa**: TypeScript (Vanilla ES Modules)
+- **Styling**: Tailwind CSS v4 + CSS Custom Properties
 
-## Fitur
-- **Tampilan Buku Besar Klasik** - Tata letak cetak bersih dengan garis pembatas ganda tanpa kartu bertumpuk atau bayangan tebal.
-- **Pemutar Video Fasilitas** - Video tur pabrik dengan pemuatan tunda agar halaman tetap ringan dibuka.
-- **Katalog Grosir Terbuka** - Daftar produk unggulan mencakup Roti Sisir, Universal Mooncake, Pia Tradisional, serta tabel spesifikasi lengkap.
-- **Keterbukaan Legalitas** - Izin edar resmi BPOM RI MD 236013017961, sertifikasi Halal BPJPH, dan standar sanitasi CPPOB.
-- **Pemesanan WhatsApp Langsung** - Format pesan otomatis untuk pedagang, toko kelontong, dan pengelola acara.
+## Struktur Proyek
 
-## Pemasangan
-```bash
-# Gandakan repositori
-git clone https://github.com/your-username/BayuBagusBakery.git
-cd BayuBagusBakery
-
-# Pasang dependensi lewat Bun
-bun install
+```text
+BayuBagusBakery/
+├── index.html                   # Dokumen utama, metadata SEO, dan struktur seksi
+├── package.json                 # Skrip pengembangan dan dependensi
+├── tsconfig.json                # Konfigurasi TypeScript strict
+├── vercel.json                  # Security headers & cache policy Vercel
+├── vite.config.ts               # Konfigurasi Vite + Tailwind v4
+├── public/
+│   ├── favicon.svg              # Ikon tab vektor
+│   ├── robots.txt
+│   ├── sitemap.xml
+│   └── assets/
+│       ├── logo.webp            # Logo merek
+│       └── factory/             # Dokumentasi asli pabrik (WebP & klip MP4)
+└── src/
+    ├── main.ts                  # Entry point aplikasi
+    ├── modules/
+    │   ├── hero-crossfade.ts    # Transisi halus foto hero (jeda saat tab tidak aktif)
+    │   ├── media-embeds.ts      # Lazy-load video YouTube & peta lokasi saat diklik
+    │   ├── navigation.ts        # Menu seluler aksesibel
+    │   └── reveal.ts            # Animasi masuk seksi berbasis IntersectionObserver
+    └── styles/
+        └── main.css             # Token tipografi, warna, layout, dan gerak
 ```
 
-## Penggunaan
+## Menjalankan Secara Lokal
+
+Pastikan [Bun](https://bun.sh) sudah terpasang.
+
 ```bash
-# Jalankan server pengembangan lokal (http://localhost:5173/)
+# Pasang dependensi
+bun install
+
+# Jalankan server pengembangan
 bun run dev
 
-# Kompilasi berkas produksi ke dist/
+# Cek tipe TypeScript
+bun run typecheck
+
+# Bangun versi produksi ke folder dist/
 bun run build
 
-# Pratinjau hasil kompilasi lokal
+# Pratinjau hasil build produksi
 bun run preview
 ```
+
+## Memperbarui Aset & Konten
+
+- **Foto Pabrik / Produk**: Simpan gambar baru berformat `.webp` ke `public/assets/factory/`, lalu perbarui atribut `src`, `width`, `height`, dan `alt` di `index.html`.
+- **Lini Produk & Profil**: Sunting teks langsung di `index.html`.
+
+## Lisensi
+
+Lihat berkas [LICENSE](LICENSE).
